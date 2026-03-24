@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Данные
+*.xlsx
+*.csv
+
+# Selenium
+geckodriver.log
+chromedriver.log
